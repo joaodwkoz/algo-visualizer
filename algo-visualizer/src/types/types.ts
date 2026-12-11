@@ -8,7 +8,8 @@ export type Node = {
 
 export type NodeSnapshot = {
   node: Node;
-  marked: boolean;
+  isCurrent: boolean;
+  isMarked: boolean;
 };
 
 export type Edge = {
@@ -23,6 +24,9 @@ export type EdgeSnapshot = {
 
 export type GraphSnapshot = {
   edges: EdgeSnapshot[];
+  nodes: NodeSnapshot[];
+  nextNodes: Node[];
+  previousNodes: Node[];
 };
 
 export type Graph = {
