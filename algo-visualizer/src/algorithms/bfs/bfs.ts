@@ -22,7 +22,7 @@ export function bfs(
   );
 
   while (queue.length > 0) {
-    const current: string = queue.shift();
+    const current: string = queue.shift() as string;
 
     for (const neighbor of adjacencyMap.get(current) ?? new Set<string>()) {
       if (!visitedNodes.has(neighbor)) {

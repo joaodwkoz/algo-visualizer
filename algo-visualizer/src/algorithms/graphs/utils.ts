@@ -17,12 +17,17 @@ export function createAdjacencyMap(
     const stringifiedNode2 = stringifyNode(edge.node2);
 
     const neighborsNode1 = adjacencyMap.get(stringifiedNode1);
-    neighborsNode1.add(stringifiedNode2);
+
+    if (neighborsNode1) {
+      neighborsNode1.add(stringifiedNode2);
+    }
 
     if (bidirectional) {
       const neighborsNode2 = adjacencyMap.get(stringifiedNode2);
 
-      neighborsNode2.add(stringifiedNode1);
+      if (neighborsNode2) {
+        neighborsNode2.add(stringifiedNode1);
+      }
     }
   }
 
