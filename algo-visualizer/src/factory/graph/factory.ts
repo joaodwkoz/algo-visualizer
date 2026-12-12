@@ -1,4 +1,4 @@
-import { parseNodes, stringifyNode } from "../../algorithms/graphs/utils";
+import { parseNodes, stringifyNode } from "../../utils/graphs/utils";
 import type {
   Edge,
   EdgeSnapshot,
@@ -29,8 +29,8 @@ export function createEdgeSnapshot(
   const stringifiedNode1 = stringifyNode(edge.node1);
   const stringifiedNode2 = stringifyNode(edge.node2);
 
-  const node1 = nodesSnapshotsMap.get(stringifiedNode1);
-  const node2 = nodesSnapshotsMap.get(stringifiedNode2);
+  const node1 = nodesSnapshotsMap.get(stringifiedNode1)!;
+  const node2 = nodesSnapshotsMap.get(stringifiedNode2)!;
 
   const edgeSnapshot: EdgeSnapshot = {
     node1,
