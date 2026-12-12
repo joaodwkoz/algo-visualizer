@@ -1,0 +1,40 @@
+# Build outputs
+dist
+dist-ssr
+
+# Dependencies & lockfiles
+node_modules
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Logs & local files
+logs
+*.log
+*.local
+
+# Coverage & cache
+coverage
+.cache
+
+# Editor & OS files
+.vscode
+.idea
+.DS_Store
+
+yarn.lock
+pnpm-lock.yaml
+
+# Logs & local files
+logs
+*.log
+*.local
+
+# Coverage & cache
+coverage
+.cache
+
+# Editor & OS files
+.vscode
+.idea
+.DS_Store
